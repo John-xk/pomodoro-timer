@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "outDir": "./out"
+  },
+  "include": [
+    "electron.vite.config.ts",
+    "electron/**/*.ts",
+    "src/**/*.ts",
+    "src/**/*.tsx"
+  ]
+}
